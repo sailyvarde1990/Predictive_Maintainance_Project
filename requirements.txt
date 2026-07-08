@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.2
+joblib>=1.2
+
+# Optional: install this only if you want to run the LSTM experiment.
+# tensorflow>=2.12
