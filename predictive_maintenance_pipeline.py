@@ -16,7 +16,7 @@ Run:
     python predictive_maintenance_pipeline.py
 
 Optional:
-    python predictive_maintenance_pipeline.py --data path/to/factory_raw_sensor_logs.csv.csv
+    python predictive_maintenance_pipeline.py --data path/to/factory_raw_sensor_logs.csv
 """
 
 from __future__ import annotations
@@ -70,7 +70,7 @@ RANDOM_STATE = 42
 DEFAULT_DATA_PATH = (
     Path(__file__).resolve().parent
     / "telementry_repository"
-    / "factory_raw_sensor_logs.csv.csv"
+    / "factory_raw_sensor_logs.csv"
 )
 OUTPUT_DIR = Path(__file__).resolve().parent / "outputs"
 MODEL_DIR = OUTPUT_DIR / "models"
